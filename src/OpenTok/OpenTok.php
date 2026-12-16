@@ -1326,6 +1326,7 @@ class OpenTok
      *    <li><code>'streams'</code> (array) &mdash; (Optional) The stream IDs of the participants' whose audio is going to be connected. If not provided, all streams in session will be selected.</li>
      *    <li><code>'headers'</code> (array) &mdash; (Optional) An object of key/val pairs with additional properties to send to your Websocket server, with a maximum length of 512 bytes.</li>
      *    <li><code>'bidirectional'</code> (boolean) &mdash; (Optional) Whether the WebSocket connection should be bidirectional. Default is false if not provided.</li>
+     *    <li><code>'subscriptionMode'</code> (string) &mdash; (Optional) Controls which streams the websocket subscribes to. <code>'selected'</code> subscribes to the streams in the request, <code>'all'</code> subscribes to every stream and ignores the streams collection, and <code>'none'</code> subscribes to no streams. With <code>'selected'</code>, a missing or empty streams collection behaves like <code>'none'</code>; <code>'none'</code> requires a bidirectional connection. If omitted, the API uses the legacy streams behavior.</li>
      * </ul>
      *
      * @return array $response Response from the API, structured as follows:
