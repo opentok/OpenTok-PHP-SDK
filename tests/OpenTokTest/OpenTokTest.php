@@ -1897,7 +1897,8 @@ class OpenTokTest extends TestCase
             ],
             'headers' => [
                 'key1' => 'value'
-            ]
+            ],
+            'subscriptionMode' => 'selected'
         ];
 
         $response = $this->opentok->connectAudio($sessionId, $token, $websocketConfig);

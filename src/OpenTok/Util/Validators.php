@@ -439,6 +439,9 @@ class Validators
         if (array_key_exists('bidirectional', $websocketOptions) && !is_bool($websocketOptions['bidirectional'])) {
             throw new InvalidArgumentException('Websocket configuration bidirectional option must be a boolean');
         }
+        if (array_key_exists('subscriptionMode', $websocketOptions) && !in_array($websocketOptions['subscriptionMode'], ['selected', 'all', 'none'], true)) {
+            throw new InvalidArgumentException('Websocket configuration subscriptionMode option must be one of: selected, all, none');
+        }
     }
 
     public static function validateAutoArchiveResolution(string $archiveResolution): void

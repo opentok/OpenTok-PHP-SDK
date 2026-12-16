@@ -143,7 +143,8 @@ class ValidatorsTest extends TestCase
             'streams' => [
                 '525503c7-913e-43a1-84b4-31b2e9fe668b',
                 '14026813-4f50-4a5a-9b72-fea25430916d'
-            ]
+            ],
+            'subscriptionMode' => 'selected'
         ];
         Validators::validateWebsocketOptions($websocketConfig);
     }
@@ -159,6 +160,27 @@ class ValidatorsTest extends TestCase
             ]
         ];
         Validators::validateWebsocketOptions($websocketConfig);
+    }
+
+    public function testWillValidateAllSubscriptionModes(): void
+    {
+        $this->expectNotToPerformAssertions();
+        foreach (['selected', 'all', 'none'] as $subscriptionMode) {
+            Validators::validateWebsocketOptions([
+                'uri' => 'ws://valid-websocket',
+                'subscriptionMode' => $subscriptionMode
+            ]);
+        }
+    }
+
+    public function testWillThrowExceptionOnInvalidSubscriptionMode(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+
+        Validators::validateWebsocketOptions([
+            'uri' => 'ws://valid-websocket',
+            'subscriptionMode' => 'invalid'
+        ]);
     }
 
     /**
