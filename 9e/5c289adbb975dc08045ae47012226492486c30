@@ -1,0 +1,28 @@
+tests/OpenTokTest/Validators/ValidatorsTest.php
+  s_58a4549f314578::t_064a444a98e290 167
+  s_58a4549f314578::t_91ff01abafd1e1 165-166,168-175
+  s_58a4549f314578::t_c248b61eb50476 146-147
+  s_58a4549f314578::t_726e2ffbe2b9af 176-185
+src/OpenTok/OpenTok.php
+  s_58a4549f314578::t_db0317bed07a5f 1329
+src/OpenTok/Util/Validators.php
+  s_58a4549f314578::t_a4327659a12244 442-444
+tests/OpenTokTest/OpenTokTest.php
+  s_58a4549f314578::t_46660468c0a507 1900-1901
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "9e5c289adbb975dc08045ae47012226492486c30",
+  "prompts": {},
+  "sessions": {
+    "s_58a4549f314578": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_e7c3b8d3-38b0-4caa-ab4d-d9c9f9d520a6",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
